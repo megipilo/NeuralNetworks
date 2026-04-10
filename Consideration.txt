@@ -1,0 +1,9 @@
+This assignment demonstrates the use of neural networks for image classification.
+
+The simple model provides a baseline performance, while the deeper model improves accuracy by using additional layers, dropout, and batch normalization to reduce overfitting.
+
+One key observation is that increasing model complexity leads to better performance, but also requires careful tuning of hyperparameters to avoid overfitting.
+
+Data normalization (scaling pixel values to 0–1) plays an important role in stabilizing training and improving convergence.
+
+Overall, the project highlights the importance of model architecture, preprocessing, and evaluation techniques in machine learning tasks.
